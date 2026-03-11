@@ -19,7 +19,6 @@ My work focuses on Digital IC Design and Computer Architecture.
 You can reach me at [tim.chen60101@gmail.com](mailto:tim.chen60101@gmail.com)
 
 Here are the languages and tools I work with:
-* **Tools**
   * **Hardware Description Language:** SystemVerilog, Verilog
   * **Programming Languages:** C/C++, Python
   * **EDA Tools:** Design Compiler, IC Compiler, Verdi, Spyglass (CDC), JasperGold (ABVIP/Superlint), ModelSim
